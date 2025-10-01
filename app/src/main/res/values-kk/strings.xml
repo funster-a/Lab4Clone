@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ресурс қолданбасы</string>
+    <string name="app_title">Ресурстар қолданбасы</string>
+    <string name="enter_name_hint">Атыңызды енгізіңіз</string>
+    <string name="greet_button_text">Құттықтау</string>
+    <string name="enter_name_msg">Өтінеміз, атыңызды енгізіңіз!</string>
+    <string name="greeting_format">Сәлем, %1$s!</string>
+
+    <string name="screen_title">Ресурстар негізгі экраны</string>
+    <string name="btn_ok">ОК</string>
+    <string name="msg_hello_generic">Қош келдіңіз, пайдаланушы!</string>
+
+    <plurals name="items_count">
+        <item quantity="one">%d хабарлама.</item>
+        <item quantity="other">%d хабарламалар.</item>
+    </plurals>
+</resources>

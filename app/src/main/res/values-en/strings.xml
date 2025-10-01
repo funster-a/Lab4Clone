@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resource App</string>
+    <string name="app_title">Resource Demo App</string>
+    <string name="enter_name_hint">Enter your name</string>
+    <string name="greet_button_text">Greet</string>
+    <string name="enter_name_msg">Please enter your name!</string>
+    <string name="greeting_format">Hello, %1$s!</string>
+
+    <string name="screen_title">Resources Main Screen</string>
+    <string name="btn_ok">OK</string>
+    <string name="msg_hello_generic">Welcome, user!</string>
+
+    <plurals name="items_count">
+        <item quantity="one">%d notification found.</item>
+        <item quantity="other">%d notifications found.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab4Clone</string>
+    <string name="app_title">Приложение \"Привет, Android!\"</string>
+    <string name="enter_name_hint">Введите ваше имя</string>
+    <string name="greet_button_text">Поприветствовать</string>
+    <string name="enter_name_msg">Пожалуйста, введите ваше имя!</string>
+    <string name="greeting_format">Привет, %1$s!</string>
+
+    <string name="screen_title">Главный экран ресурсов</string>
+    <string name="btn_ok">ОК</string>
+    <string name="msg_hello_generic">Приветствую, пользователь!</string>
+
+    <plurals name="items_count">
+        <item quantity="one">%d уведомление.</item>
+        <item quantity="few">%d уведомления.</item>
+        <item quantity="other">%d уведомлений.</item>
+    </plurals>
+</resources>
